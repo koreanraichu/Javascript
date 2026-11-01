@@ -1,26 +1,5 @@
 /* Editor fonts */
 @font-face {
-    font-family: 'Pretendard-Regular';
-    src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff');
-    font-weight: 400;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'NexonMaplestory';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/MaplestoryOTFLight.woff') format('woff');
-    font-weight: 300;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'NexonMaplestory';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/MaplestoryOTFBold.woff') format('woff');
-    font-weight: 700;
-    font-display: swap;
-}
-
-@font-face {
     font-family: 'RIDIBatang';
     src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.0/RIDIBatang.woff') format('woff');
     font-weight: normal;
@@ -28,9 +7,51 @@
 }
 
 @font-face {
-    font-family: 'SeochoBatang';
-    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2608211044@seochobatang-regular/seochobatang-regular/SeochoBatang-Regular.woff2') format('woff2');
+    font-family: 'Pretendard-Regular';
+    src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff');
     font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'BusanDandiGothic';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610132210@l/l/부산단디고딕L.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'BusanDandiGothic';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610132210@l/l/부산단디고딕M.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'BusanDandiGothic';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610132210@l/l/부산단디고딕B.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'BusanDandiMyeongjo';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610132210@l-2/l/부산단디명조L.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'BusanDandiMyeongjo';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610132210@l-2/l/부산단디명조M.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'BusanDandiMyeongjo';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610132210@l-2/l/부산단디명조B.woff2') format('woff2');
+    font-weight: 700;
     font-display: swap;
 }
 
@@ -133,32 +154,32 @@
 }
 
 @font-face {
-    font-family: 'ThinMulmaru';
-    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2607161321@thinmulmaru/thinmulmaru/ThinMulmaru Mono.woff2') format('woff2');
-    font-weight: 600;
+    font-family: 'TtukttakGamja';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610081905@tuktakpotato/tuktakpotato/tuktakpotato.woff2') format('woff2');
+    font-weight: 400;
     font-display: swap;
 }
 
 /* End */
 
 :root {
-    --main-color: #516C67;
-    --sub-color: #9B627E;
-    --sub2-color: #DFB773;
-    --pale-color: #E3DBD7;
+    --main-color: #3F5E6F;
+    --sub-color: #786B94;
+    --sub2-color: #B9ACDD;
+    --pale-color: #B5D6DC;
     --black: #353535;
     --gray: #999999;
     --white: #ffffff;
 }
 
 html {
-    font-family: 'Pretendard-Regular';
+    font-family: 'RIDIBatang';
     margin: 0;
     padding: 0;
 }
 
 body {
-    font-size: 13pt;
+    font-size: 12pt;
     color: var(--main-color);
     background: linear-gradient(135deg, var(--pale-color), var(--white));
     height: 100%;
@@ -202,7 +223,7 @@ textarea {
     font-family: inherit;
     font-size: 14pt;
     width: 90%;
-    height: 620px;
+    height: 610px;
     margin: 0 auto;
     color: var(--main-color);
     border: 1px solid var(--sub-color);
@@ -263,9 +284,9 @@ select {
 }
 
 button {
-    width: 110px;
-    height: 65px;
-    margin: 10px 15px 10px 0;
+    width: 105px;
+    height: 60px;
+    margin: 10px 18px 10px 0;
     color: var(--main-color);
     border: 1px solid var(--main-color);
     background-color: var(--sub2-color);
@@ -280,7 +301,7 @@ button:hover {
 }
 
 button > i {
-    font-size: 30pt;
+    font-size: 28pt;
 }
 
 .copied, .broomed {

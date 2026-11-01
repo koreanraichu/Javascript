@@ -28,31 +28,59 @@ fileOpen.addEventListener('change',(e)=>{
     reader.readAsText(file, 'utf-8');
 })
 
-// 다운로드(저장)
-textSave.addEventListener('click',()=>{
-    const blob = new Blob([textArea.value], {type:'text/plain'});
-    const url = window.URL.createObjectURL(blob);
-    //블롭블롭
+textSave.addEventListener('click', async () => {
+    const content = textArea.value;
+    let fileName = textTitle.value.trim();
+    if (fileName.length === 0) {
+        fileName = 'Untitled.txt';
+    } else {
+        fileName = `${fileName}.txt`;
+    }
 
+    // File System Access API 지원 여부 확인
+    if (window.showSaveFilePicker) {
+        try {
+            const options = {
+                suggestedName: fileName,
+                types: [{
+                    description: 'Text Files',
+                    accept: { 'text/plain': ['.txt'] },
+                }],
+            };
+            
+            // 저장 위치를 묻는 파일 탐색기 창 열기
+            const handle = await window.showSaveFilePicker(options);
+            const writable = await handle.createWritable();
+            await writable.write(content);
+            await writable.close();
+            return; // 정상 저장 완료
+        } catch (err) {
+            // 사용자가 취소한 경우(AbortError)는 무시하고, 그 외 에러는 기존 방식으로 처리 가능
+            if (err.name !== 'AbortError') {
+                console.error('파일 저장 중 오류가 발생했습니다:', err);
+            } else {
+                return; // 사용자가 취소를 누른 경우 중단
+            }
+        }
+    }
+
+    // --- Fallback: 기존 다운로드 방식 (API를 지원하지 않는 브라우저용) ---
+    const blob = new Blob([content], { type: 'text/plain' });
+    const url = window.URL.createObjectURL(blob);
+    
     const link = document.createElement('a');
     link.style.display = 'none';
     link.href = url;
-    if (textTitle.value.trim().length == 0) {
-        link.download = 'Untitled.txt';
-    }
-    else {
-        link.download = `${textTitle.value}.txt`;
-    }
+    link.download = fileName;
 
     document.body.appendChild(link);
-
     link.click();
 
     setTimeout(() => {
         document.body.removeChild(link);
         window.URL.revokeObjectURL(url);
     }, 100);
-})
+});
 
 // 글자수 셔주는거
 textArea.addEventListener('keyup',()=>{
@@ -116,4 +144,13 @@ fontSelection.addEventListener('change', (e) => {
     fontSelection.style.fontFamily = selectedFont;
     textTitle.style.fontFamily = selectedFont;
     textArea.style.fontFamily = selectedFont;
+});
+
+// Ctrl + S (또는 Cmd + S) 단축키 이벤트만 따로 추가
+window.addEventListener('keydown', (e) => {
+    // 사용자가 Ctrl(윈도우) 또는 Cmd(맥)를 누른 상태에서 's'를 눌렀을 때
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
+        e.preventDefault(); // 브라우저 기본 '페이지 저장' 창이 뜨는 것을 막음
+        textSave.click();   // 이미 만들어둔 버튼의 클릭 이벤트(다운로드)를 강제로 실행!
+    }
 });
