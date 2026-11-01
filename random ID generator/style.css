@@ -1,16 +1,37 @@
 @font-face {
-    font-family: 'NostalgicOnHandwriting';
-    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2607161334@griun-onhandwriting-rg/griun-onhandwriting-rg/Griun_OnHandwriting-Rg.woff2') format('woff2');
+    font-family: 'KkakdugiDrafting';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610102356@kkakdugidrafting-extralight/kkakdugidrafting-extralight/KkakdugiDrafting-ExtraLight.woff2') format('woff2');
+    font-weight: 200;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'KkakdugiDrafting';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610102356@kkakdugidrafting-extralight/kkakdugidrafting-extralight/KkakdugiDrafting-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'KkakdugiDrafting';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610102356@kkakdugidrafting-extralight/kkakdugidrafting-extralight/KkakdugiDrafting-Regular.woff2') format('woff2');
     font-weight: 400;
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'KkakdugiDrafting';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610102356@kkakdugidrafting-extralight/kkakdugidrafting-extralight/KkakdugiDrafting-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
 :root {
-    --main-color: #7E87A4;
-    --sub-color: #FBD1D1;
-    --sub2-color: #DBEDDE;
-    --black: #000;
-    --white: #fff;
+    --main-color: #4B352A;
+    --sub-color: #CA7842;
+    --sub2-color: #B2CD9C;
+    --black: #090909;
+    --white: #f0f0f0;
 }
 
 html {
@@ -19,7 +40,8 @@ html {
 }
 
 body {
-    font-family: 'NostalgicOnHandwriting';
+    font-family: 'KkakdugiDrafting';
+    font-weight: 400;
     color: var(--main-color);
     font-size: 14pt;
 }
@@ -63,7 +85,7 @@ input[type=text]:focus {
 input[type=checkbox] {
     margin-left: 15px;
     margin-right: 5px;
-    accent-color: var(--main-color);
+    accent-color: var(--sub-color);
     width: 16px;
     height: 16px;
     line-height: 1.5em;
