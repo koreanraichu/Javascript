@@ -14,6 +14,20 @@
 }
 
 @font-face {
+    font-family: 'GyunMyeongjo';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080026@gyunmyeongjo-regular/gyunmyeongjo-regular/GyunMyeongjo-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'GyunMyeongjo';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080026@gyunmyeongjo-regular/gyunmyeongjo-regular/GyunMyeongjo-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
     font-family: 'BusanDandiGothic';
     src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610132210@l/l/부산단디고딕L.woff2') format('woff2');
     font-weight: 300;
@@ -70,22 +84,8 @@
 }
 
 @font-face {
-    font-family: 'GeuriunXGukhanbakGeulbangGuri';
-    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2607161334@x-4/x/GriunXHangeul_Banguri-Rg.woff2') format('woff2');
-    font-weight: 400;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'GeuriunXGukhanbakNatseonSongeul';
-    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2607161334@x-5/x/GriunXHangeulAForeignHand-Regular.woff2') format('woff2');
-    font-weight: 400;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'NostalgicGukhanbakLovely';
-    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2607161334@x-10/x/GriunXHangeulSarangseureoun-Regular.woff2') format('woff2');
+    font-family: 'DajelDs15';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2612021131@ds15/ds15/dazelDS15.woff2') format('woff2');
     font-weight: 400;
     font-display: swap;
 }
@@ -105,44 +105,16 @@
 }
 
 @font-face {
-    font-family: 'NostalgicPopcorn';
-    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2609271946@griun-popcorn-rg/griun-popcorn-rg/Griun_Popcorn-Rg.woff2') format('woff2');
+    font-family: 'GeuriunSongyang';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610201637@griun-songyang-rg/griun-songyang-rg/Griun_Songyang-Rg.woff2') format('woff2');
     font-weight: 400;
     font-display: swap;
 }
 
 @font-face {
-    font-family: 'NostalgicDolce';
-    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2609271756@griun-dolce-rg/griun-dolce-rg/Griun_Dolce-Rg.woff2') format('woff2');
+    font-family: 'Nostalgia';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610081753@griun-perfume-rg/griun-perfume-rg/Griun_Perfume-Rg.woff2') format('woff2');
     font-weight: 400;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Rimgul';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2601-4@1.1/Limgul12.woff2') format('woff2');
-    font-weight: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Umdot';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2601-4@1.1/Umdot12.woff2') format('woff2');
-    font-weight: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Seogung';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2601-4@1.1/Suhgung12.woff2') format('woff2');
-    font-weight: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Tangba';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2601-4@1.1/Tangba12.woff2') format('woff2');
-    font-weight: normal;
     font-display: swap;
 }
 
@@ -159,6 +131,99 @@
     font-weight: 400;
     font-display: swap;
 }
+
+@font-face {
+    font-family: 'Heejoy';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Heejoy';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-ExtraLight.woff2') format('woff2');
+    font-weight: 200;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Heejoy';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Heejoy';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Heejoy';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Heejoy';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Heejoy';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Heejoy';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Heejoy';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611080015@heejoy-thin/heejoy-thin/HEEJOY-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Avocadong';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611271113@avocadong-light/avocadong-light/Avocadong-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Avocadong';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611271113@avocadong-light/avocadong-light/Avocadong-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'AvocadongVariable';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611271113@avocadong-light/avocadong-light/AvocadongVF.woff2') format('woff2');
+    font-weight: 300 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Diary';
+    src: url('https://gcore.jsdelivr.net/gh/projectnoonnu/noonfonts_220508@1.0/EarlyFontDiary.woff2') format('woff2');
+    font-weight: normal;
+    font-display: swap;
+}
+
+/* 가변: font-family: 'AvocadongVariable'; font-variation-settings: "wght" 400; */
 
 /* End */
 
