@@ -91,34 +91,6 @@
 }
 
 @font-face {
-    font-family: 'NostalgicNaramOfThought';
-    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2607151654@griun-naram-rg/griun-naram-rg/Griun_Naram-Rg.woff2') format('woff2');
-    font-weight: 400;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'NostalgicGellyRoll';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2601-1@1.0/Griun_Gellyroll-Rg.woff2') format('woff2');
-    font-weight: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'GeuriunSongyang';
-    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610201637@griun-songyang-rg/griun-songyang-rg/Griun_Songyang-Rg.woff2') format('woff2');
-    font-weight: 400;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Nostalgia';
-    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610081753@griun-perfume-rg/griun-perfume-rg/Griun_Perfume-Rg.woff2') format('woff2');
-    font-weight: 400;
-    font-display: swap;
-}
-
-@font-face {
     font-family: 'ThinMulmaru';
     src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2607161321@thinmulmaru/thinmulmaru/ThinMulmaru.woff2') format('woff2');
     font-weight: 400;
@@ -196,6 +168,13 @@
 }
 
 @font-face {
+    font-family: 'Damso';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2612181242@damso-regular/damso-regular/Damso-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
     font-family: 'Avocadong';
     src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611271113@avocadong-light/avocadong-light/Avocadong-Light.woff2') format('woff2');
     font-weight: 300;
@@ -217,8 +196,36 @@
 }
 
 @font-face {
-    font-family: 'Diary';
-    src: url('https://gcore.jsdelivr.net/gh/projectnoonnu/noonfonts_220508@1.0/EarlyFontDiary.woff2') format('woff2');
+    font-family: 'EveryoneSRoundPen';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611101345@modudunggeulpen-regular/modudunggeulpen-regular/ModuDunggeulPen-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'EveryoneSRoundPen';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611101345@modudunggeulpen-regular/modudunggeulpen-regular/ModuDunggeulPen-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SchoolSafeOmyomi';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611271113@hakgyoansimomyomi/hakgyoansimomyomi/HakgyoansimOmyomi.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Galmat';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/naverfont_04@1.0/Galmetgol.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'BareHippie';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/naverfont_01@1.0/Bareun_hipi.woff') format('woff');
     font-weight: normal;
     font-display: swap;
 }
