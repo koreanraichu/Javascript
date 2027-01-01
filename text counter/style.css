@@ -1,12 +1,13 @@
 @font-face {
-    font-family: 'Ownglyph_ParkDaHyun';
-    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/2411-3@1.0/Ownglyph_ParkDaHyun.woff2') format('woff2');
-    font-weight: normal;
-    font-style: normal;
+    font-family: 'Hippie';
+    src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610081905@hippie/hippie/hippie_히피체.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
 }
 
 body {
-    font-family: 'Ownglyph_ParkDaHyun';
+    font-family: 'Hippie';
+    font-size: 12pt;
 }
 
 .wrapper {
@@ -19,15 +20,26 @@ body {
 }
 
 .inputarea {
-    width: 50%;
+    width: 60%;
     height: 250px;
     resize: none;
-    font-family: 'Ownglyph_ParkDaHyun';
-    font-size: 14pt;
+    font-family: inherit;
+    font-size: 1.1em;
     border: 1px dotted #999999;
     outline: none;
+    border-radius: 10px;
 }
 
 .inputarea:focus {
     border: 1px solid #00498c;
+}
+
+button {
+    font-family: inherit;
+    border-radius: 5px;
+    background-color: #eeeeee;
+    border: 1px solid #00498c;
+    font-size: 1.2em;
+    width: 220px;
+    height: 35px;
 }

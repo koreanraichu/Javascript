@@ -1,9 +1,11 @@
 const inputarea = document.querySelector('#inputarea');
 const counter = document.querySelector('.count');
+const clearBtn = document.querySelector('#clearbtn');
 const maxtext = 200;
 
 counter.innerText = maxtext;
 
+// 입력 카운터 관련
 inputarea.addEventListener('keyup', () => {
     const length = inputarea.value.length;
     const remaining = maxtext - length;
@@ -18,3 +20,9 @@ inputarea.addEventListener('keyup', () => {
         counter.classList.add('almost');
     }
 });
+
+// 글자수 관련
+clearBtn.addEventListener('click', ()=>{
+    inputarea.value='';
+    counter.innerText = maxtext;
+})
